@@ -13,7 +13,7 @@ After completing the material for the week, students should be able to:
 * Define a compiler and more generally language translators, their role and relevance in the development of Computer Science
 * Distinguish between compilers and interpreters
 * Give a detailed explanation of the processes involved in each of the phases of the compilation process
-* Clearly state some compiler construction tools and their uses 
+* Clearly state and describe at least one compiler construction tool for each of the phases and their uses 
  
 ### Presentation Slides
 [Introduction to Compilers](https://gitpitch.com)
